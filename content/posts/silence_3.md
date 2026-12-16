@@ -1,5 +1,5 @@
 ---
-title: "Silence (3rd watch?)"
+title: "Silence"
 date: 2026-12-17T03:56:21+05:00
 draft: false
 author: Alexander
