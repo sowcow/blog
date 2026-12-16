@@ -5,6 +5,7 @@ draft: false
 author: Alexander
 tags:
 - movies
+- education
 ---
 
 The 1968 version is black and white, smart and abstract, so I've enjoyed it.
